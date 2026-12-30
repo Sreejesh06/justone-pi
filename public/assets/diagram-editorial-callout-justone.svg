@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" fill="none">
+  <rect width="800" height="360" fill="#F2EFE9"/>
+  <rect x="40" y="60" width="460" height="240" fill="none" stroke="#252421" stroke-width="2"/>
+  <path d="M500 120 L585 95 L740 95" stroke="#B83227" stroke-width="2"/>
+  <circle cx="500" cy="120" r="5" fill="#B83227"/>
+  <text x="590" y="85" font-family="monospace" font-size="12" font-weight="700" fill="#B83227">FIG. 01 — JUSTONE</text>
+  <text x="590" y="118" font-family="sans-serif" font-size="14" fill="#252421">Replace with real metric annotation</text>
+</svg>
