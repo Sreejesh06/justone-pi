@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+submission-assets/chime-*.png
+submission-assets/preview-*.png
+submission-assets/telltale-*.png
+data/
