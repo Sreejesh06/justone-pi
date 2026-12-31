@@ -8,9 +8,12 @@ import '@fontsource/ibm-plex-mono/400.css';
 import '@fontsource/ibm-plex-mono/600.css';
 import './styles/tokens.css';
 import { App } from './App';
+import { LandingPage } from './components/LandingPage';
+import { shouldShowLanding } from './routes';
+import { getCircleRefFromUrl } from './services/piSdk';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    {shouldShowLanding(window.location.pathname, getCircleRefFromUrl()) ? <LandingPage /> : <App />}
   </StrictMode>
 );

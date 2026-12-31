@@ -61,3 +61,9 @@ motion:
 ## Overview
 - **Desktop (`>= 960px`):** Sticky 320px left command rail (Golden Daily Slot + Bento Pulse + 7-Day UTC Streak) beside a 2-column Pinterest-vibe masonry discovery grid.
 - **Mobile (`<= 768px`):** Native thumb-first single-column app with floating white pill bottom dock.
+
+## Public homepage
+
+- `/` reads like a neighborhood field guide: a short personal hook, one annotated example, the daily-pick rule, then a direct path to Discover at `/app`. Circle share links still open Discover without a landing-page detour.
+- Warm paper (`#F9F6EE`), deep green map ink (`#233A31`), and the app’s existing gold accent frame a single recommendation. The map is illustrative, and the example is labeled rather than presented as a live post.
+- Fraunces is reserved for editorial headlines. Instrument Sans and IBM Plex Mono carry body copy and field labels. Keyboard focus stays visible; the example disclosure works without motion and needs no new dependency.

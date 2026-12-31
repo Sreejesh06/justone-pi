@@ -321,13 +321,13 @@ export function App() {
     <div className="chime-shell">
       <header className="chime-header">
         <div className="chime-header-inner">
-          <div className="brand-row">
-            <img src="/logo.svg" alt="JustOne logo" />
+          <a className="brand-row" href="/" aria-label="JustOne home">
+            <img src="/logo.svg" alt="" />
             <div>
               <div className="brand-title">JustOne</div>
               <div className="brand-sub">1 verified human pick a day</div>
             </div>
-          </div>
+          </a>
 
           <nav className="desktop-tabs" aria-label="Primary navigation">
             <button type="button" className="tab-btn" aria-current={tab === 'feed' ? 'page' : undefined} onClick={() => setTab('feed')}>

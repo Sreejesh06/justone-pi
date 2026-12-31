@@ -1,0 +1,429 @@
+.field-page {
+  --field-paper: #f9f6ee;
+  --field-note: #fffdf6;
+  --field-ink: #20251e;
+  --field-muted: #53594d;
+  --field-rule: #d7d7ca;
+  --field-night: #233a31;
+  --field-night-ink: #fbf6e8;
+  --field-night-muted: #d0dccf;
+  --field-title: 'Fraunces', Georgia, serif;
+  background-color: var(--field-paper);
+  background-image: radial-gradient(ellipse at 80% 18%, #efe8d5 0%, transparent 52%);
+  color: var(--field-ink);
+}
+
+.field-page a {
+  color: inherit;
+}
+
+.field-page :is(a, summary):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.field-wrap {
+  inline-size: min(100% - clamp(40px, 9vw, 144px), 1240px);
+  margin-inline: auto;
+}
+
+.field-header,
+.field-brand,
+.field-header nav,
+.field-nav-link,
+.field-hero-actions,
+.field-cta,
+.field-story-link {
+  display: flex;
+  align-items: center;
+}
+
+.field-header {
+  justify-content: space-between;
+  min-block-size: 80px;
+  gap: 12px;
+  border-bottom: 1px solid var(--field-rule);
+}
+
+.field-brand {
+  gap: 10px;
+  min-block-size: 44px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  text-decoration: none;
+}
+
+.field-header nav {
+  gap: clamp(12px, 2.5vw, 36px);
+}
+
+.field-nav-link,
+.field-story-link {
+  gap: 8px;
+  min-block-size: 44px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.field-nav-app {
+  border: 1px solid var(--field-rule);
+  border-radius: var(--radius-pill);
+  padding: 0 14px;
+}
+
+.field-nav-link:hover,
+.field-story-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.field-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 88px);
+  padding-block: clamp(44px, 5.5vw, 80px);
+}
+
+.field-kicker {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  font: 600 0.75rem/1.4 var(--font-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.field-kicker > span {
+  inline-size: 9px;
+  block-size: 9px;
+  flex: none;
+  background: var(--gold-frame);
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+
+.field-intro h1,
+.field-story h2,
+.field-footer p:last-child {
+  font-family: var(--field-title);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+}
+
+.field-intro h1 {
+  margin: 18px 0 24px;
+  font-size: clamp(3.1rem, 6.4vw, 6.25rem);
+  line-height: 0.99;
+}
+
+.field-intro h1 em {
+  font-style: normal;
+  background: linear-gradient(transparent 67%, var(--gold-frame) 67%, var(--gold-frame) 90%, transparent 90%);
+  box-decoration-break: clone;
+}
+
+.field-lede {
+  max-inline-size: 39ch;
+  margin: 0;
+  color: var(--field-muted);
+  font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+}
+
+.field-hero-actions {
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-top: 28px;
+}
+
+.field-cta {
+  justify-content: center;
+  gap: 12px;
+  width: fit-content;
+  min-block-size: 52px;
+  padding: 0 20px;
+  border: 1px solid var(--field-ink);
+  border-radius: var(--radius-pill);
+  background: var(--gold-frame);
+  box-shadow: 0 3px 0 var(--field-ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.field-cta:hover {
+  background: #ffe37b;
+}
+
+.field-guest {
+  margin: 16px 0 0;
+  color: var(--field-muted);
+  font-size: 0.875rem;
+}
+
+.field-preview {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  display: grid;
+  align-content: start;
+  min-inline-size: 0;
+  min-block-size: clamp(410px, 36vw, 495px);
+  margin: 0;
+  padding: 24px clamp(18px, 3.5vw, 48px) 34px;
+  border-radius: 4px 48px 4px 4px;
+  background: var(--field-night);
+  color: var(--field-night-ink);
+  box-shadow: 0 4px 8px #20251e12, 0 22px 40px -24px #20251e66;
+}
+
+.field-map {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.field-water {
+  fill: #344f43;
+}
+
+.field-streets {
+  fill: none;
+  stroke: #668074;
+  stroke-width: 1.25px;
+}
+
+.field-trail {
+  fill: none;
+  stroke: var(--gold-frame);
+  stroke-width: 2px;
+  stroke-dasharray: 3 8;
+  stroke-linecap: round;
+}
+
+.field-waypoint {
+  fill: var(--field-night);
+  stroke: var(--gold-frame);
+  stroke-width: 2px;
+}
+
+.field-waypoint-center {
+  fill: var(--gold-frame);
+}
+
+.field-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: clamp(56px, 8vw, 106px);
+  font: 600 0.75rem/1.4 var(--font-mono);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.field-legend span,
+.field-note-category,
+.field-note-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.field-legend > span {
+  padding: 6px 9px;
+  background: var(--field-night);
+  border: 1px solid #668074;
+  border-radius: 4px;
+}
+
+.field-note {
+  width: min(100%, 350px);
+  padding: clamp(18px, 3vw, 28px);
+  border: 1px solid #e7debc;
+  border-radius: 3px;
+  background: var(--field-note);
+  color: var(--field-ink);
+  box-shadow: inset 0 1px #fff, 0 4px 10px #15271f38, 0 15px 36px #15271f63;
+  transform: rotate(-2deg);
+}
+
+.field-note-category,
+.field-note-location {
+  color: var(--field-muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.field-note-category {
+  padding: 4px 8px;
+  border-radius: 3px;
+  background: var(--pastel-amber);
+  color: var(--field-ink);
+}
+
+.field-note h2 {
+  margin: 12px 0 8px;
+  font: 600 clamp(1.5rem, 3vw, 2rem)/1.1 var(--field-title);
+  letter-spacing: -0.04em;
+}
+
+.field-note > p {
+  margin: 0 0 16px;
+}
+
+.field-note-details {
+  margin-top: 12px;
+  border-top: 1px dashed var(--field-rule);
+}
+
+.field-note-details summary {
+  min-block-size: 44px;
+  padding-block: 11px;
+  cursor: pointer;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.field-note-details p {
+  margin: 0;
+  color: var(--field-muted);
+}
+
+.field-story {
+  padding-block: clamp(48px, 7vw, 96px);
+  background: var(--field-night);
+  color: var(--field-night-ink);
+}
+
+.field-story-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+  gap: clamp(24px, 6vw, 88px);
+}
+
+.field-story h2,
+.field-footer p:last-child {
+  max-inline-size: 15ch;
+  margin: 12px 0;
+  font-size: clamp(2.25rem, 4.6vw, 4.3rem);
+  line-height: 1.02;
+}
+
+.field-story-intro > p:last-child,
+.field-steps p {
+  margin: 0;
+  color: var(--field-night-muted);
+  font-size: 1.0625rem;
+}
+
+.field-story-intro > p:last-child {
+  max-inline-size: 35ch;
+  margin-top: 18px;
+}
+
+.field-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #668074;
+}
+
+.field-steps li {
+  display: grid;
+  grid-template-columns: 2.2rem minmax(0, 1fr);
+  gap: 10px;
+  padding: 20px 0;
+  border-bottom: 1px solid #668074;
+}
+
+.field-steps li > span {
+  margin-top: 4px;
+  color: var(--gold-frame);
+  font: 600 0.875rem/1.5 var(--font-mono);
+}
+
+.field-steps h3 {
+  margin: 0 0 4px;
+  font-size: 1.1875rem;
+  line-height: 1.3;
+}
+
+.field-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: clamp(40px, 6vw, 80px);
+}
+
+.field-footer p:last-child {
+  max-inline-size: none;
+  margin-bottom: 0;
+  font-size: clamp(2rem, 3.6vw, 3.375rem);
+}
+
+@media (max-width: 760px) {
+  .field-header {
+    min-block-size: 68px;
+  }
+
+  .field-hero,
+  .field-story-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .field-intro h1 {
+    max-inline-size: 13ch;
+    font-size: clamp(2.9rem, 10vw, 4.75rem);
+  }
+
+  .field-preview {
+    min-block-size: 0;
+    padding-bottom: 26px;
+    border-top-right-radius: 32px;
+  }
+
+  .field-legend {
+    margin-bottom: 38px;
+  }
+
+  .field-note {
+    transform: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .field-header nav > :first-child {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .field-cta {
+    transition: transform 150ms var(--ae-ease);
+  }
+
+  .field-cta:hover {
+    transform: translateY(-2px);
+  }
+
+  .field-cta:active {
+    transform: translateY(2px);
+  }
+
+  .field-note-details[open] > p {
+    animation: field-note-in 180ms var(--ae-ease) both;
+  }
+
+  @keyframes field-note-in {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
